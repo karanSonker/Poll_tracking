@@ -1,0 +1,25 @@
+.student-page {
+  padding: 24px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.student-page h2 {
+  text-align: center;
+}
+
+/* Question */
+.card label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+/* Timer */
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+    

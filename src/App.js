@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import { socket } from './Socket';
+import TeacherDashboard from './components/Teacher/teacher'
+import StudentInterface from './components/Student/student';
+import "./index.css";
+import "./styles/teacher.css";
+import "./styles/student.css";
+import "./styles/chat.css";
+import "./styles/result.css";
+
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+  const [role, setRole] = useState(null);
+
+  if (!role) {
+    return (
+      <div style={{ padding: 40 }}>
+        <h1>Live Polling System</h1>
+        <button onClick={() => setRole('student')}>I'm a Student</button>
+        <button onClick={() => setRole('teacher')}>I'm a Teacher</button>
+      </div>
+    );
+  }
+
+  return role === 'teacher'
+    ? <TeacherDashboard socket={socket} />
+    : <StudentInterface socket={socket} />;
 }
 
 export default App;

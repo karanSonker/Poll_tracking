@@ -1,0 +1,55 @@
+.poll-results {
+  margin-top: 20px;
+}
+
+.question {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.result-row {
+  margin-bottom: 12px;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.option-index {
+  background: #ececff;
+  color: #5a4bff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+  line-height: 24px;
+  font-size: 14px;
+}
+
+.progress-wrapper {
+  position: relative;
+  background: #f0f0f0;
+  height: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #6a5cff, #8f85ff);
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+.percent {
+  position: absolute;
+  right: 6px;
+  top: -18px;
+  font-size: 12px;
+  color: #555;
+}
